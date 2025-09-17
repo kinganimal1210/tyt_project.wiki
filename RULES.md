@@ -18,3 +18,6 @@
 > ```git push organ <브랜치이름>```
 
 ## Commit-Rule
+- 다른 사람 코드는 임의 수정 절대 금지-> 간단한 오타가 아니면 띄어쓰기도 수정 금지
+- 상대방 코드에서 이해안되는점음 issue에 제기
+- 자세한 commit style은 다음 영상을 따른다-> https://youtu.be/tkkbYCajCjM?si=FdHt1vNOS0yDyn5Q
