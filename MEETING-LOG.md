@@ -25,5 +25,6 @@
 > 로고? 팀이름?
 
 ## 9/18 meeting log
--dawdad
-awdawdasdawd
+- Figma UI 업데이트 
+> https://www.figma.com/design/yKd7VneizL9vWsSz7xayFr/%EC%BA%A1%EC%8A%A4%ED%86%A4-2.0?node-id=0-1&t=o2kud2QDcu8AgXeQ-1
+
