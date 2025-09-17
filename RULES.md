@@ -21,7 +21,7 @@
 - 다른 사람 코드는 임의 수정 절대 금지-> 간단한 오타가 아니면 띄어쓰기도 수정 금지
 - 상대방 코드에서 이해안되는점음 issue에 제기
 - Conventional Commits를 따르며 자세한 commit style은 다음 영상을 따른다-> https://youtu.be/tkkbYCajCjM?si=FdHt1vNOS0yDyn5Q
-> 타입(type) 예시\
+- 타입(type) 예시\
 > feat: 새로운 기능 추가 (예: 프로필 생성 API 추가)\
 > fix: 버그 수정 (예: 채팅 알림 안 뜨는 문제 해결)\
 > docs: 문서 변경 (README, 주석 등)\
