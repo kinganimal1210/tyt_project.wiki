@@ -1,4 +1,5 @@
 # Git-Commit-Rule
+## GitWorkFlow
 - local 환경에 repo 복제 
 > ```git clone (gitAddress)```
 - IDE에서 repo 사용중 또는 clone을 한 경우 최신상태 불러오기
@@ -15,3 +16,5 @@
 > ```git checkout <브랜치이름>```
 - 브랜치의 내용을 repo에 반영. add->commit->push
 > ```git push organ <브랜치이름>```
+
+## Commit-Rule
