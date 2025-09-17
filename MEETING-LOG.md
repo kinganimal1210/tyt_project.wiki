@@ -1,4 +1,4 @@
-## 9-15 meeting log --omg
+## 9/15 meeting log by omg
 - MVP 정의
 1. 회원가입/로그인 기능 -> 어떻게 구현할건지? 전남대 SSO auth나 API 가능한지 알아보기 / 이메일 인증방식 가능한지 알아보기
 2. 개인 프로필 작성/수정 기능 -> 개인 프로필에 들어갈 특성 정하기
@@ -24,6 +24,6 @@
 > 사용 기술 스택 정하기 (프론트/백엔드/데이터베이스)
 > 로고? 팀이름?
 
-## 9-18 meeting log
+## 9/18 meeting log
 -dawdad
 awdawdasdawd
