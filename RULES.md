@@ -6,6 +6,8 @@
 > ```git pull organ dev```
 - 브랜치 생성
 > ```git checkout -b <브랜치이름>```
+- 브랜치 이동
+> ```git checkout <브랜치이름>```
 - 파일상태 확인
 > ```git status```
 - staging area에 파일 올리기
