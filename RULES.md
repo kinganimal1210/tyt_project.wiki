@@ -7,7 +7,7 @@
 - 브랜치 생성
 > ```git checkout -b <브랜치이름>```
 - 브랜치 이동
-> ```git checkout <브랜치이름>```
+> ```git checkout <브랜치이름>``` <br>
 > ```git branch -r``` : 원격저장소 (깃허브) 브랜치 상태 확인 <br>
 > ```git branch -a``` : 로컬저장소 (내 컴퓨터) 브랜치 상태 확인
 - 파일상태 확인
