@@ -14,5 +14,6 @@
 > 3. messages <br>
 > - id(PK), chatID, senderID, content, createAT <br>
 5. match_log
->
+> - id(PK), userID(FK), senderID(FK), content, createAT <br>
 6. ai_recommand
+> - id(PK), userID(FK), recommandedSkills(추천 스킬), recommandedProfiles(추천 프로필), createAt <br>
